@@ -1,0 +1,15 @@
+[project]
+name = "wealth-vol3"
+version = "0.1.0"
+description = "ScalpV2 backtesting - multi-timeframe crypto scalping strategy"
+requires-python = ">=3.11"
+dependencies = [
+    "ccxt>=4.0",
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "pyarrow>=14.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
